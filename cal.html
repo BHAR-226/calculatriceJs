@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+    <div class="calculatrice">
+        <h3 id="mes"><b><i>Scientific calculator</i></b></h3>
+        <div class="ecran">
+            <form action="">
+                <input id="val1" name="n1" type="text">
+                <input id="val2" name="n2" type="text">
+                <input id="result" name="result" type="text">
+                <label for="Operateur"><b>Opérateur</b>:</label>
+                <select name="Operateur" id="operateur">
+                    <option value="">chosir</option>
+                    <option value="+">+</option>
+                    <option value="-">-</option>
+                    <option value="*">*</option>
+                    <option value="/">/</option>
+                </select>
+        </form>
+        </div> 
+        <div class="clavier">
+            <button class="digit" onclick="affich(this)">1</button>
+            <button class="digit" onclick="affich(this)">2</button>
+            <button class="digit" onclick="affich(this)">3</button>
+            <button class="digit" onclick="affich(this)">4</button>
+            <button class="digit" onclick="affich(this)">5</button>
+            <button class="digit" onclick="affich(this)">6</button>
+            <button class="digit" onclick="affich(this)">7</button>
+            <button class="digit" onclick="affich(this)">8</button>
+            <button class="digit" onclick="affich(this)">9</button>
+            <button class="digit" onclick="affich(this)">.</button>
+            <button class="digit" onclick="affich(this)">0</button>
+            <button id="egal" class="digit"
+            onclick="calculator()">=</button>
+ 
+        </div>
+        <button id="clean" onclick="effacer()">clear</button>
+    </div>
+    <script src="cal.js"></script>
+</body>
+</html>
